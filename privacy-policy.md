@@ -42,7 +42,6 @@
 | الرسم فوق التطبيقات | العدّاد العائم: دائرة صغيرة تعرض رقمك فوق التطبيقات الأخرى لتعدّ وأنت تقرأ أو تشاهد. **اختياري تماماً**، ولا يظهر إن لم تمنح الإذن، والتطبيق يعمل كاملاً بدونه. ولا يقرأ شيئاً ممّا تحته على الشاشة. |
 | الإشعارات | تذكيرات تضبطها أنت بنفسك. تُجدول على جهازك، ولا يمرّ بها خادم. |
 | التشغيل بعد الإقلاع | إعادة جدولة تلك التذكيرات بعد إعادة تشغيل الجهاز، وإلا ضاعت. |
-| الاهتزاز | اهتزازة عند بلوغ ٣٣ أو ١٠٠ أو هدفك. |
 
 ## الأطفال
 
@@ -105,7 +104,6 @@ offline if the request never succeeds.
 | Draw over other apps | The floating counter: a small circle showing your number above other apps, so you can count while reading or watching. **Entirely optional** — it does not appear unless you grant the permission, and the app works fully without it. It reads nothing from the screen beneath it. |
 | Notifications | Reminders you set yourself. Scheduled on your device; no server is involved. |
 | Run after boot | To re-schedule those reminders after a restart, which would otherwise be lost. |
-| Vibrate | A pulse at 33, 100, or your target. |
 
 ## Children
 
